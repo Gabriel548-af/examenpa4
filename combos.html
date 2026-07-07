@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Siete Sopas - Combos</title>
+    
+    <!-- CDN de Bootstrap 5 (Obligatorio para la rúbrica) -->
+    <link href="https://jsdelivr.net" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <style>
+        /* ESTILOS EXACTOS DE TU PÁGINA WEB */
+        body {
+            background-color: #050505;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Cabecera original: SIETE SOPAS a la izquierda, menú a la derecha */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 40px 60px;
+            background-color: #050505;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #ffffff;
+            margin: 0;
+        }
+
+        /* Tu apartado nav-custom idéntico */
+        .nav-custom {
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav-custom a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .nav-custom a:hover {
+            color: #ffc107;
+        }
+
+        /* El contenedor grande gris oscuro de tu captura */
+        .contenedor-principal-gris {
+            background-color: #111111;
+            border-radius: 8px;
+            padding: 50px 40px;
+            margin: 0 40px;
+            text-align: left;
+        }
+
+        .subtitulo-naranja {
+            color: #ff9f1a;
+            font-size: 14px;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .descripcion-subtitulo {
+            color: #a0a0a0;
+            font-size: 13px;
+            margin-bottom: 40px;
+        }
+
+        /* [REQUISITO] Animación utilizando Keyframes para tus cajas de combos */
+        @keyframes latidoEfecto {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.01); box-shadow: 0 0 15px rgba(255, 193, 7, 0.1); }
+            100% { transform: scale(1); }
+        }
+
+        /* Tu caja con borde punteado amarillo de ancho completo */
+        .caja-cupon-punteado {
+            border: 2px dashed #ffc107;
+            border-radius: 8px;
+            padding: 30px;
+            background-color: #111111;
+            animation: latidoEfecto 3s ease-in-out infinite; 
+            margin-bottom: 25px; /* Espaciado inferior entre cajas de combos */
+        }
+
+        .titulo-oferta {
+            color: #ffc107;
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+
+        .texto-oferta {
+            color: #ffffff;
+            font-size: 13px;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        /* Tu botón amarillo */
+        .btn-amarillo-cupon {
+            background-color: #ffc107;
+            color: #000000;
+            font-weight: bold;
+            font-size: 12px;
+            border: none;
+            padding: 8px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            width: fit-content;
+            transition: background-color 0.2s;
+        }
+
+        .btn-amarillo-cupon:hover {
+            background-color: #e0a800;
+        }
+
+        /* ESTILO PARA LAS IMÁGENES DENTRO DE LOS COMBOS */
+       .imagen-combo {
+    width: 100%;
+    max-width: 180px; /* Evita que crezca de forma desproporcionada */
+    height: 140px;    /* Altura fija ideal para que mantenga estética de cupón */
+    object-fit: cover; /* Hace que la imagen se adapte perfectamente sin estirarse */
+    border-radius: 6px;
+}
+
+        /* [REQUISITO] Media Query para diseño responsivo en móviles */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+                padding: 20px;
+            }
+            .nav-custom {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+            .contenedor-principal-gris {
+                margin: 0 15px;
+                padding: 25px;
+            }
+            .imagen-combo {
+                margin-top: 20px; /* Separa la imagen si pasa a estar abajo en celulares */
+            }
+        }
+
+        /* Tu pie de página dorado inferior */
+        .pie-pagina-dorado {
+            color: #ffc107;
+            font-size: 12px;
+            font-weight: bold;
+            padding: 40px;
+            margin: 0;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- TU CABECERA CON EL DISEÑO QUE YA TIENES -->
+    <header>
+        <div class="logo">Siete Sopas</div>
+        <nav class="nav-custom">
+            <a href="index.html">Inicio</a>
+            <a href="blog.html">Blog</a>
+            <a href="galeria.html">Galería</a>
+            <a href="videos.html">Videos</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="contactos.html">Contactos</a>
+            <a href="promociones.html">Promociones</a>
+            <a href="combos.html">Combos</a>
+        </nav>
+        <div style="background: #111; padding: 12px 0; text-align: center;">
+        <a href="#" target="_blank" style="margin: 0 15px; color: #fff; font-size: 24px;"><i class="fab fa-facebook"></i></a>
+        <a href="#" target="_blank" style="margin: 0 15px; color: #fff; font-size: 24px;"><i class="fab fa-instagram"></i></a>
+        <a href="#" target="_blank" style="margin: 0 15px; color: #fff; font-size: 24px;"><i class="fab fa-tiktok"></i></a>
+        <a href="#" target="_blank" style="margin: 0 15px; color: #fff; font-size: 24px;"><i class="fab fa-whatsapp"></i></a>
+    </div>
+    </header>
+
+    <!-- CUERPO PRINCIPAL CON EL CONTENEDOR GRIS DE TU CAPTURA -->
+    <main class="container-fluid p-0">
+        <div class="contenedor-principal-gris">
+            
+            <div class="subtitulo-naranja">🍱 Combos Especiales</div>
+            <div class="descripcion-subtitulo">Las mejores combinaciones criollas preparadas para compartir en familia.</div>
+
+            <!-- COMBO 1 -->
+            <div class="caja-cupon-punteado">
+                <div class="row align-items-center">
+                    <!-- Contenido izquierdo -->
+                    <div class="col-12 col-md-8">
+                        <div class="titulo-oferta">Combo Súper Familiar Criollo</div>
+                        <div class="texto-oferta">
+                            Llévate 2 Sopas Grandes a elección + 1 Porción de Pan al Ajo Especial + 1 Jarra de Chicha Morada de 1 Litro por un precio especial.
+                        </div>
+                        <button type="button" class="btn-amarillo-cupon btn-ordenar" data-combo="Familiar Criollo">
+                            Adquirir Combo
+                        </button>
+                    </div>
+                    <!-- Imagen derecha (puedes cambiar el link src por la ruta de tus imágenes locales si lo deseas) -->
+                    <div class="col-12 col-md-4">
+                        <img src="img/sopa200.jpg" class="img-fluid imagen-combo" alt="Combo Familiar">
+                    </div>
+                </div>
+            </div>
+
+            <!-- COMBO 2 -->
+            <div class="caja-cupon-punteado" style="animation-delay: 0.5s;">
+                <div class="row align-items-center">
+                    <!-- Contenido izquierdo -->
+                    <div class="col-12 col-md-8">
+                        <div class="titulo-oferta">Combo Caldo y Tradición</div>
+                        <div class="texto-oferta">
+                            1 Caldo de Gallina Concentrado + 1 Porción de Tequeños Criollos + 1 Vaso de Chicha Helada. Ideal para recuperar energías.
+                        </div>
+                        <button type="button" class="btn-amarillo-cupon btn-ordenar" data-combo="Caldo y Tradición">
+                            Adquirir Combo
+                        </button>
+                    </div>
+                    <!-- Imagen derecha -->
+                    <div class="col-12 col-md-4">
+                        <img src="img/sopa100.jpg" class="img-fluid imagen-combo" alt="Combo Caldo">
+                    </div>
+                </div>
+            </div>
+
+            <!-- COMBO 3 -->
+            <div class="caja-cupon-punteado" style="animation-delay: 1s;">
+                <div class="row align-items-center">
+                    <!-- Contenido izquierdo -->
+                    <div class="col-12 col-md-8">
+                        <div class="titulo-oferta">Combo Menestrón de la Casa</div>
+                        <div class="texto-oferta">
+                            1 Menestrón Grande con abundante carne y queso + 1 Porción de Pan Campesino recién horneado + Infusión del día.
+                        </div>
+                        <button type="button" class="btn-amarillo-cupon btn-ordenar" data-combo="Menestrón de la Casa">
+                            Adquirir Combo
+                        </button>
+                    </div>
+                    <!-- Imagen derecha -->
+                    <div class="col-12 col-md-4">
+                        <img src="img/sopa300.jpg" class="img-fluid imagen-combo" alt="Combo Menestrón">
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- TU PIE DE PÁGINA INFERIOR -->
+    <footer class="pie-pagina-dorado">
+        ¡Las Siete Sopas más destacadas del Perú!
+    </footer>
+
+    <!-- SCRIPTS OBLIGATORIOS (BOOTSTRAP 5 + SWEETALERT2) -->
+    <script src="https://jsdelivr.net"></script>
+    <script src="https://jsdelivr.net"></script>
+
+    <!-- LÓGICA DE LA VENTANA EMERGENTE -->
+    <script>
+        const botones = document.querySelectorAll('.btn-ordenar');
+        
+        botones.forEach(boton => {
+            boton.addEventListener('click', function() {
+                const nombreCombo = this.getAttribute('data-combo');
+                
+                              Swal.fire({
+                    title: '¡Combo Solicitado!',
+                    text: `Has seleccionado el Combo ${nombreCombo}. Código de pedido: SS-COMBOS-PA4. Acércate a la caja para registrar tu orden.`,
+                    icon: 'success',
+                    confirmButtonText: 'Entendido',
+                    confirmButtonColor: '#ffc107',
+                    background: '#111111',
+                    color: '#ffffff'
+                });
+            });
+        });
+    </script>
+</body>
+</html>

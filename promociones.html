@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Siete Sopas - Promociones</title>
+    
+    <!-- CDN de Bootstrap 5 (Obligatorio para la rúbrica) -->
+    <link href="https://jsdelivr.net" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <style>
+        /* ESTILOS EXACTOS DE TU PÁGINA WEB */
+        body {
+            background-color: #050505;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Cabecera original: SIETE SOPAS a la izquierda, menú a la derecha */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 40px 60px;
+            background-color: #050505;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #ffffff;
+            margin: 0;
+        }
+
+        /* Tu apartado nav-custom idéntico */
+        .nav-custom {
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav-custom a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        /* El contenedor grande gris oscuro de tu captura */
+        .contenedor-principal-gris {
+            background-color: #111111;
+            border-radius: 8px;
+            padding: 50px 40px;
+            margin: 0 40px;
+            text-align: left; /* Todo alineado a la izquierda */
+        }
+
+        .subtitulo-naranja {
+            color: #ff9f1a;
+            font-size: 14px;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .descripcion-subtitulo {
+            color: #a0a0a0;
+            font-size: 13px;
+            margin-bottom: 40px;
+        }
+
+        /* [REQUISITO] Animación utilizando Keyframes para tu caja de cupón */
+        @keyframes latidoEfecto {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.015); box-shadow: 0 0 15px rgba(255, 193, 7, 0.15); }
+            100% { transform: scale(1); }
+        }
+
+        /* Tu caja con borde punteado amarillo a la izquierda */
+       .caja-cupon-punteado {
+    border: 2px dashed #ffc107;
+    border-radius: 8px;
+    padding: 30px;
+    background-color: #111111;
+    height: 100%; /* Hace que todas las cajas tengan la misma altura horizontal */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    animation: latidoEfecto 3s ease-in-out infinite; 
+}
+
+
+        .titulo-oferta {
+            color: #ffc107;
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+
+        .texto-oferta {
+            color: #ffffff;
+            font-size: 13px;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        /* Tu botón amarillo */
+        .btn-amarillo-cupon {
+            background-color: #ffc107;
+            color: #000000;
+            font-weight: bold;
+            font-size: 12px;
+            border: none;
+            padding: 8px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        .btn-amarillo-cupon:hover {
+            background-color: #e0a800;
+        }
+
+        /* [REQUISITO] Media Query para que no se desarme en celulares */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+                padding: 20px;
+            }
+            .nav-custom {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+            .contenedor-principal-gris {
+                margin: 0 15px;
+                padding: 25px;
+            }
+        }
+
+        /* Tu pie de página dorado inferior */
+        .pie-pagina-dorado {
+            color: #ffc107;
+            font-size: 12px;
+            font-weight: bold;
+            padding: 40px;
+            margin: 0;
+            text-align: left;
+        }
+        /* Estilos para el contenedor de la imagen grande de la derecha */
+.contenedor-imagen-lateral {
+    height: 100%;
+    min-height: 400px; /* Asegura un tamaño mínimo en tabletas */
+    display: flex;
+}
+
+.imagen-publicitaria {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Hace que la imagen llene todo el espacio sin estirarse feo */
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+/* Modificación sutil para que tus cajas mantengan buen margen */
+.caja-cupon-punteado {
+    border: 2px dashed #ffc107;
+    border-radius: 8px;
+    padding: 20px;
+    background-color: #111111;
+    animation: latidoEfecto 3s ease-in-out infinite;
+}
+
+    </style>
+</head>
+<body>
+
+    <!-- TU CABECERA CON EL DISEÑO QUE YA TIENES -->
+    <header>
+        <div class="logo">Siete Sopas</div>
+        <nav class="nav-custom">
+            <a href="index.html">Inicio</a>
+            <a href="blog.html">Blog</a>
+            <a href="galeria.html">Galería</a>
+            <a href="videos.html">Videos</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="contactos.html">Contactos</a>
+            <a href="promociones.html">Promociones</a>
+            <a href="combos.html">Combos</a>
+        </nav>
+        <div style="background: #111; padding: 12px 0; text-align: center;">
+        <a href="#" target="_blank" style="margin: 0 15px; color: #fff; font-size: 24px;"><i class="fab fa-facebook"></i></a>
+        <a href="#" target="_blank" style="margin: 0 15px; color: #fff; font-size: 24px;"><i class="fab fa-instagram"></i></a>
+        <a href="#" target="_blank" style="margin: 0 15px; color: #fff; font-size: 24px;"><i class="fab fa-tiktok"></i></a>
+        <a href="#" target="_blank" style="margin: 0 15px; color: #fff; font-size: 24px;"><i class="fab fa-whatsapp"></i></a>
+    </div>
+    </header>
+
+    <!-- CUERPO PRINCIPAL CON EL CONTENEDOR GRIS DE TU CAPTURA -->
+    <main class="container-fluid p-0">
+       <div class="contenedor-principal-gris">
+    
+    <div class="subtitulo-naranja">📌 Promociones Exclusivas</div>
+    <div class="descripcion-subtitulo">Sabor único al mejor precio. Válido mostrando esta pantalla en caja.</div>
+
+    <!-- FILA PRINCIPAL: Divide la pantalla en Promociones e Imagen -->
+    <div class="row align-items-stretch g-4">
+        
+        <!-- COLUMNA IZQUIERDA: Tus 3 promociones apiladas una abajo de otra -->
+        <div class="col-12 col-md-5 d-flex flex-column gap-3">
+            
+            <!-- PROMOCIÓN 1 -->
+            <div class="caja-cupon-punteado">
+                <div class="titulo-oferta">¡2x1 en Sopa Criolla Mediana!</div>
+                <div class="texto-oferta">
+                    Disfruta las tardes de invierno con nuestra mejor combinación artesanal y el clásico pan de la casa.
+                </div>
+                <button type="button" class="btn-amarillo-cupon btn-reclamar" data-promo="2x1 en Sopa Criolla">
+                    Reclamar Cupón
+                </button>
+            </div>
+
+            <!-- PROMOCIÓN 2 -->
+            <div class="caja-cupon-punteado" style="animation-delay: 0.5s;">
+                <div class="titulo-oferta">¡Caldo de Gallina + Chicha Gratis!</div>
+                <div class="texto-oferta">
+                    Por la compra de cualquier Caldo de Gallina grande, llévate un vaso de chicha morada artesanal completamente gratis.
+                </div>
+                <button type="button" class="btn-amarillo-cupon btn-reclamar" data-promo="Caldo de Gallina + Chicha">
+                    Reclamar Cupón
+                </button>
+            </div>
+
+            <!-- PROMOCIÓN 3 -->
+            <div class="caja-cupon-punteado" style="animation-delay: 1s;">
+                <div class="titulo-oferta">¡30% Dscto. en Menestrón!</div>
+                <div class="texto-oferta">
+                    Disfruta de nuestro contundente menestrón de la casa con un descuento especial válido de lunes a jueves.
+                </div>
+                <button type="button" class="btn-amarillo-cupon btn-reclamar" data-promo="30% Dscto. en Menestrón">
+                    Reclamar Cupón
+                </button>
+            </div>
+
+        </div>
+
+        <!-- COLUMNA DERECHA: La gran imagen que cubre todo el espacio vacío -->
+        <div class="col-12 col-md-7">
+            <div class="contenedor-imagen-lateral">
+                <!-- Puedes cambiar este enlace de ejemplo por una imagen local de tu proyecto -->
+               
+            </div>
+        </div>
+
+    </div> <!-- Fin de la fila principal -->
+
+</div>
+
+
+    </main>
+
+    <!-- TU PIE DE PÁGINA INFERIOR -->
+    <footer class="pie-pagina-dorado">
+        ¡Las Siete Sopas más destacadas del Perú!
+    </footer>
+
+    <!-- SCRIPTS OBLIGATORIOS (BOOTSTRAP 5 + SWEETALERT2) -->
+    <script src="https://jsdelivr.net"></script>
+    <script src="https://jsdelivr.net"></script>
+
+    <!-- LÓGICA DE LA VENTANA EMERGENTE -->
+    <script>
+        document.getElementById('reclamarBoton').addEventListener('click', function() {
+            // [REQUISITO] Abre la ventana emergente combinando con tu fondo oscuro
+            Swal.fire({
+                title: '¡Cupón Activado!',
+                text: 'Muestra el código en caja: CAFE-PA4-ISIL',
+                icon: 'success',
+                confirmButtonText: 'Entendido',
+                confirmButtonColor: '#ffc107',
+                background: '#111111',
+                color: '#ffffff'
+            });
+        });
+    </script>
+</body>
+</html>
